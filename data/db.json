@@ -1,0 +1,28 @@
+{
+  "blogs": [
+    {
+      "title": "My first blog",
+      "body": "why do we use it?\nIt is a long established fact",
+      "author": " mario ",
+      "id": "1"
+    },
+    {
+      "id": "e9dc",
+      "title": "khizer ",
+      "body": "Learning React",
+      "author": "mario"
+    },
+    {
+      "id": "66b9",
+      "title": "mubeen",
+      "body": "Sumeen",
+      "author": "mario"
+    },
+    {
+      "id": "c140",
+      "title": "Hello Ninjas again",
+      "body": "Lorem",
+      "author": "mario"
+    }
+  ]
+}
